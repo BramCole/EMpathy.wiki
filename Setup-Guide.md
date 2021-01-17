@@ -1,0 +1,1 @@
+stuff about deploying onto phone for testing
