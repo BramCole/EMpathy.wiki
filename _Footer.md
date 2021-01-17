@@ -1,1 +1,1 @@
-[Home](https://github.com/BramCole/EMSpace/wiki) | [Technical Documentation](https://github.com/BramCole/EMSpace/wiki/Technical-Documentation) | 
+[Home](https://github.com/BramCole/EMSpace/wiki) | [About](https://github.com/BramCole/EMSpace/wiki/About) | [Technical Documentation](https://github.com/BramCole/EMSpace/wiki/Technical-Documentation) | 
